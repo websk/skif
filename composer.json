@@ -13,7 +13,7 @@
     "ext-pdo_mysql": "*",
     "ext-session": "*",
     "ext-xmlwriter": "*",
-    "slim/slim": "4.15.*",
+    "slim/slim": "^4.16.3",
     "slim/php-view": "3.4.*",
     "websk/php-auth": "4.0.*",
     "websk/php-cache": "3.0.*",
